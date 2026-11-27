@@ -1,0 +1,157 @@
+job_id,brand,posisi,kota,status,rank,candidate_id,nama,skor
+J001,Salad MOI,Crew Salad Bar,Jakarta,Filled,1,C1013,Bayu Santoso,93.8
+J001,Salad MOI,Crew Salad Bar,Jakarta,Filled,2,C0423,Umar Hidayat,87.5
+J001,Salad MOI,Crew Salad Bar,Jakarta,Filled,3,C0278,Rizky Lestari,87.5
+J002,Salad MOI,Crew Salad Bar,Jakarta,Closed,1,C0160,kartika saputra,92.9
+J002,Salad MOI,Crew Salad Bar,Jakarta,Closed,2,C0149,Eko Santoso,92.9
+J002,Salad MOI,Crew Salad Bar,Jakarta,Closed,3,C0636,Eko Firmansyah,92.9
+J003,Salad MOI,Crew Salad Bar,Bandung,Closed,1,C1013,Bayu Santoso,87.5
+J003,Salad MOI,Crew Salad Bar,Bandung,Closed,2,C0546,Yoga Anggraini,83.8
+J003,Salad MOI,Crew Salad Bar,Bandung,Closed,3,C0620,Wahyu Hidayat,81.2
+J004,Salad MOI,Store Supervisor,Depok,Open,1,C0008,Siti Wijaya,100.0
+J004,Salad MOI,Store Supervisor,Depok,Open,2,C0248,Aditya Setiawan,92.9
+J004,Salad MOI,Store Supervisor,Depok,Open,3,C0444,Dian Setiawan,92.9
+J005,Salad MOI,Store Supervisor,Medan,Closed,1,C0444,Dian Setiawan,85.7
+J005,Salad MOI,Store Supervisor,Medan,Closed,2,C0210,Budi Anggraini,85.7
+J005,Salad MOI,Store Supervisor,Medan,Closed,3,C0248,Aditya Setiawan,82.9
+J006,Salad MOI,Quality Control Staff,Surabaya,Closed,1,C0309,Rani Rahmawati,85.7
+J006,Salad MOI,Quality Control Staff,Surabaya,Closed,2,C0989,Putri Purnama,85.7
+J006,Salad MOI,Quality Control Staff,Surabaya,Closed,3,C1114,Tegar Hidayat,85.7
+J007,Salad MOI,Supply Chain Staff,Surabaya,Filled,1,C0758,Rina Wibowo,92.9
+J007,Salad MOI,Supply Chain Staff,Surabaya,Filled,2,C0362,Dian Setiawan,92.9
+J007,Salad MOI,Supply Chain Staff,Surabaya,Filled,3,C0355,Muhammad Pratama,85.7
+J008,Salad MOI,Finance Staff,Jakarta,Filled,1,C0668,Umar Utami,85.7
+J008,Salad MOI,Finance Staff,Jakarta,Filled,2,C0523,Gita Wijaya,85.7
+J008,Salad MOI,Finance Staff,Jakarta,Filled,3,C1126,Rani Susanto,85.7
+J009,Salad MOI,HR Staff,Jakarta,Filled,1,C1032,Rizky Utami,91.7
+J009,Salad MOI,HR Staff,Jakarta,Filled,2,C1108,Nadia Lestari,91.7
+J009,Salad MOI,HR Staff,Jakarta,Filled,3,C0352,Rizky Purnama,91.7
+J010,Salad MOI,Marketing Staff,Jakarta,Open,1,C0494,Dimas Nugroho,80.0
+J010,Salad MOI,Marketing Staff,Jakarta,Open,2,C1094,Siti Wibowo,78.6
+J010,Salad MOI,Marketing Staff,Jakarta,Open,3,C1197,Vina Rahmawati,77.9
+J011,Salad MOI,Social Media Specialist,Jakarta,Open,1,C1238,Budi Aulia,90.0
+J011,Salad MOI,Social Media Specialist,Jakarta,Open,2,C1269,Gita Ramadhan,85.7
+J011,Salad MOI,Social Media Specialist,Jakarta,Open,3,C1166,Dian Setiawan,85.7
+J012,Salad MOI,Graphic Designer,Jakarta,Filled,1,C1173,Wahyu Hakim,91.7
+J012,Salad MOI,Graphic Designer,Jakarta,Filled,2,C1208,Aditya Nugroho,91.7
+J012,Salad MOI,Graphic Designer,Jakarta,Filled,3,C0439,Nurul Setiawan,91.7
+J013,Salad MOI,Business Development,Jakarta,Open,1,C0581,Rizky Firmansyah,85.7
+J013,Salad MOI,Business Development,Jakarta,Open,2,C0586,Putri Kurniawan,82.9
+J013,Salad MOI,Business Development,Jakarta,Open,3,C0987,Eko Puspita,78.6
+J014,Kopi Buah,Barista,Bandung,Filled,1,C0620,Wahyu Hidayat,85.7
+J014,Kopi Buah,Barista,Bandung,Filled,2,C0134,Fitri Permana,85.7
+J014,Kopi Buah,Barista,Bandung,Filled,3,C0578,Andi Kusuma,85.7
+J015,Kopi Buah,Barista,Bandung,Open,1,C0229,Wahyu Kusuma,85.7
+J015,Kopi Buah,Barista,Bandung,Open,2,C0134,Fitri Permana,85.7
+J015,Kopi Buah,Barista,Bandung,Open,3,C0817,Tegar Setiawan,85.7
+J016,Kopi Buah,Barista,Medan,Closed,1,C0134,Fitri Permana,87.5
+J016,Kopi Buah,Barista,Medan,Closed,2,C0578,Andi Kusuma,81.2
+J016,Kopi Buah,Barista,Medan,Closed,3,C0827,Bagus Susanto,81.2
+J017,Kopi Buah,Barista,Jakarta,Closed,1,C0521,Rizky Anggraini,87.5
+J017,Kopi Buah,Barista,Jakarta,Closed,2,C0423,Umar Hidayat,87.5
+J017,Kopi Buah,Barista,Jakarta,Closed,3,C0042,Indah Kurniawan,83.8
+J018,Kopi Buah,Store Supervisor,Depok,Open,1,C0008,Siti Wijaya,85.7
+J018,Kopi Buah,Store Supervisor,Depok,Open,2,C0444,Dian Setiawan,85.7
+J018,Kopi Buah,Store Supervisor,Depok,Open,3,C1132,Intan Wibowo,85.7
+J019,Kopi Buah,Store Supervisor,Bandung,Filled,1,C0444,Dian Setiawan,100.0
+J019,Kopi Buah,Store Supervisor,Bandung,Filled,2,C0054,rina puspita,91.7
+J019,Kopi Buah,Store Supervisor,Bandung,Filled,3,C0888,Yoga Syahputra,91.7
+J020,Kopi Buah,Quality Control Staff,Tangerang,Filled,1,C0989,Putri Purnama,92.9
+J020,Kopi Buah,Quality Control Staff,Tangerang,Filled,2,C0852,Siti Hidayat,85.7
+J020,Kopi Buah,Quality Control Staff,Tangerang,Filled,3,C0763,budi permana,85.7
+J021,Kopi Buah,Supply Chain Staff,Tangerang,Filled,1,C0355,Muhammad Pratama,100.0
+J021,Kopi Buah,Supply Chain Staff,Tangerang,Filled,2,C0362,Dian Setiawan,91.7
+J021,Kopi Buah,Supply Chain Staff,Tangerang,Filled,3,C0683,dewi pratama,91.7
+J022,Kopi Buah,HR Staff,Jakarta,Filled,1,C1213,umar firmansyah,91.7
+J022,Kopi Buah,HR Staff,Jakarta,Filled,2,C1108,Nadia Lestari,91.7
+J022,Kopi Buah,HR Staff,Jakarta,Filled,3,C0352,Rizky Purnama,91.7
+J023,Kopi Buah,Marketing Staff,Jakarta,Filled,1,C1197,Vina Rahmawati,92.9
+J023,Kopi Buah,Marketing Staff,Jakarta,Filled,2,C0389,Lestari Maharani,85.7
+J023,Kopi Buah,Marketing Staff,Jakarta,Filled,3,C0756,Nadia Puspita,85.7
+J024,Kopi Buah,Graphic Designer,Jakarta,Filled,1,C0240,Farhan Nugroho,100.0
+J024,Kopi Buah,Graphic Designer,Jakarta,Filled,2,C1148,Umar Susanto,91.7
+J024,Kopi Buah,Graphic Designer,Jakarta,Filled,3,C0714,Kartika Susanto,91.7
+J025,Kopi Buah,Social Media Specialist,Jakarta,Filled,1,C1166,Dian Setiawan,92.9
+J025,Kopi Buah,Social Media Specialist,Jakarta,Filled,2,C0705,Rina Permana,85.7
+J025,Kopi Buah,Social Media Specialist,Jakarta,Filled,3,C0834,Citra Anggraini,85.7
+J026,Hola Jus,Crew Juice Bar,Jakarta,Open,1,C0183,Kartika Hakim,85.7
+J026,Hola Jus,Crew Juice Bar,Jakarta,Open,2,C1013,Bayu Santoso,85.7
+J026,Hola Jus,Crew Juice Bar,Jakarta,Open,3,C1047,Nadia Hidayat,85.7
+J027,Hola Jus,Crew Juice Bar,Bekasi,Filled,1,C1267,Tegar Ramadhan,85.7
+J027,Hola Jus,Crew Juice Bar,Bekasi,Filled,2,C0175,Fitri Permana,85.7
+J027,Hola Jus,Crew Juice Bar,Bekasi,Filled,3,C0704,Bayu Puspita,85.7
+J028,Hola Jus,Crew Juice Bar,Tangerang,Closed,1,C1267,Tegar Ramadhan,87.5
+J028,Hola Jus,Crew Juice Bar,Tangerang,Closed,2,C0719,Bagus Ramadhan,87.5
+J028,Hola Jus,Crew Juice Bar,Tangerang,Closed,3,C0546,Yoga Anggraini,87.5
+J029,Hola Jus,Store Supervisor,Bogor,Filled,1,C0888,Yoga Syahputra,100.0
+J029,Hola Jus,Store Supervisor,Bogor,Filled,2,C0350,Yoga Aulia,91.7
+J029,Hola Jus,Store Supervisor,Bogor,Filled,3,C0444,Dian Setiawan,91.7
+J030,Hola Jus,Store Supervisor,Medan,Closed,1,C0444,Dian Setiawan,91.7
+J030,Hola Jus,Store Supervisor,Medan,Closed,2,C0008,Siti Wijaya,90.0
+J030,Hola Jus,Store Supervisor,Medan,Closed,3,C0886,Dimas Rahmawati,83.3
+J031,Hola Jus,Quality Control Staff,Tangerang,Filled,1,C0309,Rani Rahmawati,92.9
+J031,Hola Jus,Quality Control Staff,Tangerang,Filled,2,C1114,Tegar Hidayat,85.7
+J031,Hola Jus,Quality Control Staff,Tangerang,Filled,3,C0871,Citra Purnama,82.9
+J032,Hola Jus,Supply Chain Staff,Surabaya,Filled,1,C0355,Muhammad Pratama,100.0
+J032,Hola Jus,Supply Chain Staff,Surabaya,Filled,2,C1070,tegar hidayat,91.7
+J032,Hola Jus,Supply Chain Staff,Surabaya,Filled,3,C0166,Dian Rahmawati,83.3
+J033,Hola Jus,Supply Chain Staff,Bekasi,Filled,1,C0355,Muhammad Pratama,100.0
+J033,Hola Jus,Supply Chain Staff,Bekasi,Filled,2,C0254,ILHAM ANGGRAINI,91.7
+J033,Hola Jus,Supply Chain Staff,Bekasi,Filled,3,C0683,dewi pratama,91.7
+J034,Hola Jus,Finance Staff,Jakarta,Filled,1,C1037,Fajar Setiawan,82.9
+J034,Hola Jus,Finance Staff,Jakarta,Filled,2,C0815,Vina Santoso,78.6
+J034,Hola Jus,Finance Staff,Jakarta,Filled,3,C0449,Umar Permana,78.6
+J035,Hola Jus,HR Staff,Jakarta,Filled,1,C1108,Nadia Lestari,92.9
+J035,Hola Jus,HR Staff,Jakarta,Filled,2,C1213,umar firmansyah,85.7
+J035,Hola Jus,HR Staff,Jakarta,Filled,3,C1032,Rizky Utami,85.7
+J036,Hola Jus,Marketing Staff,Jakarta,Closed,1,C1197,Vina Rahmawati,91.7
+J036,Hola Jus,Marketing Staff,Jakarta,Closed,2,C0389,Lestari Maharani,83.3
+J036,Hola Jus,Marketing Staff,Jakarta,Closed,3,C0950,Siti Hakim,83.3
+J037,Hola Jus,Business Development,Jakarta,Filled,1,C0987,Eko Puspita,92.9
+J037,Hola Jus,Business Development,Jakarta,Filled,2,C0549,Maya Wibowo,78.6
+J037,Hola Jus,Business Development,Jakarta,Filled,3,C0581,Rizky Firmansyah,78.6
+J038,EatFit,Crew Kitchen,Bekasi,Closed,1,C1047,Nadia Hidayat,87.5
+J038,EatFit,Crew Kitchen,Bekasi,Closed,2,C1013,Bayu Santoso,87.5
+J038,EatFit,Crew Kitchen,Bekasi,Closed,3,C1119,Tegar Santoso,87.5
+J039,EatFit,Crew Kitchen,Bandung,Closed,1,C0704,Bayu Puspita,92.9
+J039,EatFit,Crew Kitchen,Bandung,Closed,2,C0401,Fajar Handayani,85.7
+J039,EatFit,Crew Kitchen,Bandung,Closed,3,C0578,Andi Kusuma,85.7
+J040,EatFit,Crew Kitchen,Bekasi,Filled,1,C1267,Tegar Ramadhan,92.9
+J040,EatFit,Crew Kitchen,Bekasi,Filled,2,C0226,agus setiawan,90.0
+J040,EatFit,Crew Kitchen,Bekasi,Filled,3,C0719,Bagus Ramadhan,85.7
+J041,EatFit,Store Supervisor,Jakarta,Closed,1,C0248,Aditya Setiawan,92.9
+J041,EatFit,Store Supervisor,Jakarta,Closed,2,C0888,Yoga Syahputra,92.9
+J041,EatFit,Store Supervisor,Jakarta,Closed,3,C0886,Dimas Rahmawati,85.7
+J042,EatFit,Quality Control Staff,Tangerang,Filled,1,C0169,Tegar Anggraini,91.7
+J042,EatFit,Quality Control Staff,Tangerang,Filled,2,C1289,fajar firmansyah,91.7
+J042,EatFit,Quality Control Staff,Tangerang,Filled,3,C0421,Dimas Maharani,90.0
+J043,EatFit,Quality Control Staff,Bekasi,Filled,1,C0309,Rani Rahmawati,91.7
+J043,EatFit,Quality Control Staff,Bekasi,Filled,2,C1114,Tegar Hidayat,91.7
+J043,EatFit,Quality Control Staff,Bekasi,Filled,3,C0763,budi permana,83.3
+J044,EatFit,Supply Chain Staff,Bekasi,Closed,1,C0355,Muhammad Pratama,92.9
+J044,EatFit,Supply Chain Staff,Bekasi,Closed,2,C1070,tegar hidayat,92.9
+J044,EatFit,Supply Chain Staff,Bekasi,Closed,3,C0683,dewi pratama,92.9
+J045,EatFit,Marketing Staff,Jakarta,Filled,1,C1197,Vina Rahmawati,85.7
+J045,EatFit,Marketing Staff,Jakarta,Filled,2,C0950,Siti Hakim,85.7
+J045,EatFit,Marketing Staff,Jakarta,Filled,3,C0448,Maya Anggraini,85.0
+J046,EatFit,Marketing Staff,Jakarta,Closed,1,C0950,Siti Hakim,85.7
+J046,EatFit,Marketing Staff,Jakarta,Closed,2,C1197,Vina Rahmawati,85.7
+J046,EatFit,Marketing Staff,Jakarta,Closed,3,C1094,Siti Wibowo,85.7
+J047,EatFit,Social Media Specialist,Jakarta,Filled,1,C0834,Citra Anggraini,92.9
+J047,EatFit,Social Media Specialist,Jakarta,Filled,2,C0257,Rina Pratama,85.7
+J047,EatFit,Social Media Specialist,Jakarta,Filled,3,C0705,Rina Permana,85.7
+J048,EatFit,Social Media Specialist,Jakarta,Filled,1,C1238,Budi Aulia,90.0
+J048,EatFit,Social Media Specialist,Jakarta,Filled,2,C1269,Gita Ramadhan,85.7
+J048,EatFit,Social Media Specialist,Jakarta,Filled,3,C1166,Dian Setiawan,85.7
+J049,EatFit,Business Development,Jakarta,Filled,1,C0549,Maya Wibowo,83.3
+J049,EatFit,Business Development,Jakarta,Filled,2,C0129,Vina Puspita,76.7
+J049,EatFit,Business Development,Jakarta,Filled,3,C0556,Andi Hakim,76.7
+J050,EatFit,HR Staff,Jakarta,Filled,1,C0352,Rizky Purnama,91.7
+J050,EatFit,HR Staff,Jakarta,Filled,2,C0162,Vina Hakim,91.7
+J050,EatFit,HR Staff,Jakarta,Filled,3,C0680,Indah Setiawan,91.7
+J051,EatFit,Graphic Designer,Jakarta,Filled,1,C0437,Fajar Nugroho,92.9
+J051,EatFit,Graphic Designer,Jakarta,Filled,2,C0796,Wahyu Rahmawati,85.7
+J051,EatFit,Graphic Designer,Jakarta,Filled,3,C0240,Farhan Nugroho,85.7
+J052,EatFit,Finance Staff,Jakarta,Filled,1,C0523,Gita Wijaya,100.0
+J052,EatFit,Finance Staff,Jakarta,Filled,2,C0449,Umar Permana,91.7
+J052,EatFit,Finance Staff,Jakarta,Filled,3,C0123,Farhan Hakim,83.3
