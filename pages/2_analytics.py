@@ -5,6 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 from src.data_loader import load_applications, load_job_openings
 from components.styles import inject_global_styles
+from components.theme import ACCENT, BRANDS, FUNNEL, GRID, PIE, plotly_layout
 
 inject_global_styles()
 
@@ -38,18 +39,16 @@ with col_funnel:
         orientation="h",
         text=funnel_data.apply(lambda r: f"{r['Candidates']:,} ({r['Percentage']:.1f}%)", axis=1),
         color="Stage",
-        color_discrete_sequence=["#ef4444", "#f97316", "#facc15", "#38bdf8", "#818cf8", "#22c55e"],
+        color_discrete_sequence=FUNNEL,
     )
-    fig_funnel.update_layout(
-        paper_bgcolor="#000000",
-        plot_bgcolor="#0b0f17",
-        font=dict(color="#ffffff"),
+    fig_funnel.update_traces(textposition="outside", cliponaxis=False)
+    fig_funnel.update_layout(**plotly_layout(
         showlegend=False,
-        yaxis=dict(autorange="reversed", gridcolor="#1f2937"),
-        xaxis=dict(gridcolor="#1f2937"),
-        margin=dict(l=20, r=20, t=10, b=20),
+        yaxis=dict(autorange="reversed", gridcolor=GRID),
+        xaxis=dict(gridcolor=GRID),
+        margin=dict(l=20, r=90, t=10, b=20),
         height=320,
-    )
+    ))
     st.plotly_chart(fig_funnel, use_container_width=True)
     st.caption("53.3% pelamar (872 orang) langsung gugur di tahap skrining berkas awal.")
 
@@ -61,15 +60,13 @@ with col_bottleneck:
         values=cv_rejections.values,
         names=cv_rejections.index,
         hole=0.45,
-        color_discrete_sequence=["#dc2626", "#ea580c", "#d97706", "#2563eb", "#7c3aed", "#64748b"],
+        color_discrete_sequence=PIE,
     )
-    fig_reasons.update_layout(
-        paper_bgcolor="#000000",
-        font=dict(color="#ffffff"),
+    fig_reasons.update_layout(**plotly_layout(
         legend=dict(orientation="h", yanchor="bottom", y=-0.3, font=dict(size=10)),
         margin=dict(l=10, r=10, t=10, b=10),
         height=320,
-    )
+    ))
     st.plotly_chart(fig_reasons, use_container_width=True)
     st.caption("Lebih dari 90% diskualifikasi disebabkan kualifikasi dasar (skill, pendidikan, domisili).")
 
@@ -88,24 +85,17 @@ with col_dur1:
         y="days_to_hire",
         text=brand_hire_stats["days_to_hire"].apply(lambda v: f"{v:.1f} hari"),
         color="company_name",
-        color_discrete_map={
-            "Salad MOI": "#22c55e",
-            "EatFit": "#f97316",
-            "Hola Jus": "#06b6d4",
-            "Kopi Buah": "#92400e",
-        },
+        color_discrete_map=BRANDS,
         title="Rata-rata Days-to-Hire per Brand",
     )
-    fig_brand_hire.update_layout(
-        paper_bgcolor="#000000",
-        plot_bgcolor="#0b0f17",
-        font=dict(color="#ffffff"),
+    fig_brand_hire.update_traces(textposition="outside", cliponaxis=False)
+    fig_brand_hire.update_layout(**plotly_layout(
         showlegend=False,
-        xaxis=dict(title="", gridcolor="#1f2937"),
-        yaxis=dict(title="Hari", gridcolor="#1f2937"),
+        xaxis=dict(title="", gridcolor=GRID),
+        yaxis=dict(title="Hari", gridcolor=GRID),
         margin=dict(l=20, r=20, t=40, b=20),
         height=280,
-    )
+    ))
     st.plotly_chart(fig_brand_hire, use_container_width=True)
 
 with col_dur2:
@@ -116,19 +106,17 @@ with col_dur2:
         y="department",
         orientation="h",
         text=dept_hire_stats["days_to_hire"].apply(lambda v: f"{v:.1f} hari"),
-        color_discrete_sequence=["#3b82f6"],
+        color_discrete_sequence=[ACCENT],
         title="Rata-rata Days-to-Hire per Departemen",
     )
-    fig_dept_hire.update_layout(
-        paper_bgcolor="#000000",
-        plot_bgcolor="#0b0f17",
-        font=dict(color="#ffffff"),
+    fig_dept_hire.update_traces(textposition="outside", cliponaxis=False)
+    fig_dept_hire.update_layout(**plotly_layout(
         showlegend=False,
-        yaxis=dict(title="", autorange="reversed", gridcolor="#1f2937"),
-        xaxis=dict(title="Hari", gridcolor="#1f2937"),
-        margin=dict(l=20, r=20, t=40, b=20),
+        yaxis=dict(title="", autorange="reversed", gridcolor=GRID),
+        xaxis=dict(title="Hari", gridcolor=GRID),
+        margin=dict(l=20, r=70, t=40, b=20),
         height=280,
-    )
+    ))
     st.plotly_chart(fig_dept_hire, use_container_width=True)
 
 st.markdown('<div class="section-header">Simulasi Dampak Efisiensi & Akselerasi Rekrutmen (ROI)</div>', unsafe_allow_html=True)

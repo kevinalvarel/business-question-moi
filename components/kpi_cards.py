@@ -13,7 +13,7 @@ def render_kpi_metrics(
             st.markdown(
                 f"""<div class="metric-card">
                     <div class="metric-label">Total Candidates</div>
-                    <div class="metric-value-white">{total:,}</div>
+                    <div class="metric-value-dark">{total:,}</div>
                 </div>
                 <div class="metric-card">
                     <div class="metric-label">Under Review (70% - 84.9%)</div>
@@ -29,7 +29,7 @@ def render_kpi_metrics(
                 </div>
                 <div class="metric-card">
                     <div class="metric-label">Not Qualified (< 70%)</div>
-                    <div class="metric-value-white">{not_qualified:,}</div>
+                    <div class="metric-value-dark">{not_qualified:,}</div>
                 </div>""",
                 unsafe_allow_html=True,
             )
@@ -38,7 +38,7 @@ def render_kpi_metrics(
         c1.markdown(
             f"""<div class="metric-card">
                 <div class="metric-label">Total Candidates</div>
-                <div class="metric-value-white">{total:,}</div>
+                <div class="metric-value-dark">{total:,}</div>
             </div>""",
             unsafe_allow_html=True,
         )
@@ -59,7 +59,7 @@ def render_kpi_metrics(
         c4.markdown(
             f"""<div class="metric-card">
                 <div class="metric-label">Not Qualified</div>
-                <div class="metric-value-white">{not_qualified:,}</div>
+                <div class="metric-value-dark">{not_qualified:,}</div>
             </div>""",
             unsafe_allow_html=True,
         )
